@@ -10,6 +10,7 @@ const App = () => {
         <Navbar />
       </div>
       <Hero />
+      {/* Git experimental branch code */}
       <Accordion />
       <Footer />
     </div>
