@@ -7,6 +7,17 @@ const App = () => {
     <div>
       <Navbar />
       <Hero />
+
+      <h1>Hello 1</h1>
+      <h1>Hello 2</h1>
+      <h1>Hello 3</h1>
+      <h1>Hello 4</h1>
+      <h1>Hello 5</h1>
+
+      <p>New p added</p>
+
+      <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ipsam, facere.</p>
+
       <Footer />
     </div>
   );
