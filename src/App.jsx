@@ -7,13 +7,6 @@ const App = () => {
     <div>
       <Navbar />
       <Hero />
-
-      <h1>Hello 1</h1>
-      <h1>Hello 2</h1>
-      <h1>Hello 3</h1>
-      <h1>Hello 4</h1>
-      <h1>Hello 5</h1>
-
       <Footer />
     </div>
   );
