@@ -15,6 +15,8 @@ const App = () => {
       <h1>Hello 5</h1>
 
       <h1>Commit 5</h1>
+      
+      <h1>Commit 6</h1>
 
       <Footer />
     </div>
