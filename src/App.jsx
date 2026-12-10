@@ -14,8 +14,10 @@ const App = () => {
       <h1>Hello 4</h1>
       <h1>Hello 5</h1>
 
+      <h1>Commit 7 Added</h1>
+
       <h1>Commit 5</h1>
-      
+
       <h1>Commit 6</h1>
 
       <Footer />
