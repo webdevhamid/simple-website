@@ -14,7 +14,7 @@ const App = () => {
       <h1>Hello 4</h1>
       <h1>Hello 5</h1>
 
-      <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ipsam, facere.</p>
+      <h1>Commit 5</h1>
 
       <Footer />
     </div>
